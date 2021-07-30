@@ -7,9 +7,8 @@ This will open the gui and run the commands of the script line by line if specif
 
 ## Variables
 You will have some predefined variables, which are:
-
-${sdir} -> always extends to the directory of the currently active script
-${n} -> The n-th argument given to the program or script
+* ${sdir} -> always extends to the directory of the currently active script
+* ${n} -> The n-th argument given to the program or script
 
 ## Commands
 object myobject ${sdir}/../../meshes/sphere.obj pos 0 0 0 scale 1 1 0.5 #Reads a wavefront-file, names it myoobject and performs transformations (from left to right)
