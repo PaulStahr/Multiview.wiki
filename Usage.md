@@ -1,13 +1,16 @@
+## Arguments
 The program can be started by
 
 ./Multiview (<script>)
 
-This will open the gui and run the commands of the script line by line if specified. Control can be done either by command line or by the gui. You will have some predefined variables, which are:
+This will open the gui and run the commands of the script line by line if specified. Control can be done either by command line or by the gui.
+
+## Variables
+You will have some predefined variables, which are:
 
 ${sdir} -> always extends to the directory of the currently active script
 
-Some important commands are:
-
+## Commands
 object myobject ${sdir}/../../meshes/sphere.obj pos 0 0 0 scale 1 1 0.5 #Reads a wavefront-file, names it myoobject and performs transformations (from left to right)
 
 id myobject 255 #Assigns an id, which can be rendered into an exported image for further computation
@@ -20,6 +23,7 @@ exit #Exit program
 
 help # Get a longer list of possible commands.
 
+## Synchronization
 Putting an & at the end of the line results of running the command in background, which is recommended to increase overall performance. Because the program works as a state-machine, parallel running tasks might influence each other. To synchronize you can use the command
 "join" together with the following arguments:
 * sread Waits until no background operation will influenced the scene
