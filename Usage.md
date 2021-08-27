@@ -31,3 +31,7 @@ Putting an & at the end of the line results of running the command in background
 * fread Waits until no background operation will read from a file
 * fwrite Waits until no background operation will write to a file
 * all Waits until no background operation is running
+
+## Export
+As a start we recommend to have a look at an example python-script which can be used as a generator for exporting frames over a range and handle the synchronization.
+[export_frames.py](https://github.com/PaulStahr/Multiview/blob/master/python/export_frames.py)
