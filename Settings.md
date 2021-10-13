@@ -1,5 +1,5 @@
 ### Approximated
-Images can be generated directly or via a cubemap as intermediate step. While the former is usually faster, the distortions of the non-euclidean geometry will cause inaccurate results for large faces.
+Apply non-eucledean geometry already in the vertex stage, bypassing the computational intensive creation of cubemaps. This can be faster by a factor up to 5, but distort large faces.
 
 ## General
 ### Fov
@@ -18,6 +18,6 @@ Divide by the number of frames which are between Past and Future. In the case of
 ### Preresolution
 The resolution of the intermediate cubemap. Each texture will have a size of k x k. The best choice of this value depends on the output-resolution and Field of view. If direct mapping is activated this should exactly match the output-resolution.
 ### Depthbuffer
-Resolution of distance-values. Increase if objects of slightly different distances don't hide each other correctly.
+Resolution of distance-values. Increase if you observe Z-fighting, ie. objects of slightly different distances don't hide each other correctly.
 ### Culling
 Render only faces with specific normal-direction to increase performance.
