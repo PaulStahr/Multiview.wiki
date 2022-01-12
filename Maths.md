@@ -11,7 +11,7 @@
 ## Flow
 |Entity|Information|
 |--|--|
-|Measure|Radians per frame and Relative Distance|
+|Measure|Radians or relative distance change per frame|
 |Dimensions|3|
 |Precision|Half float|
 |Reference Test:|[test-flow](https://github.com/PaulStahr/Multiview/tree/master/test/flow)|
