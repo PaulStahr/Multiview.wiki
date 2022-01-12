@@ -25,3 +25,11 @@ The magnitude of the flow is independent of the position on the projection and s
 |Dimensions|1|
 |Precision|float|
 |Reference Test:|[test-depth](https://github.com/PaulStahr/Multiview/tree/master/test/depth)|
+
+## Position
+|Entity|Information|
+|--|--|
+|Measure|3d-position|
+|Dimension|3|
+|Precision|float|
+|Reference Test:|[test-position](https://github.com/PaulStahr/Multiview/tree/master/test/position)|
