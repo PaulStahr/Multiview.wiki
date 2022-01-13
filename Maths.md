@@ -8,28 +8,13 @@
 
 [comment]: <> (*E = mc<sup>2</sup>*)
 # Measures
+|Mode|Description|Dimension|Precision|Reference Test|
+|--|--|--|--|--|
+|Rendered|Mapped object color|3|uint8||
+|Index|Mapped index value|1|uint32||
+|Depth|Euclidean distance|1|float|[test-depth](https://github.com/PaulStahr/Multiview/tree/master/test/depth)|
+|Position|3d-Position|3|float|[test-position](https://github.com/PaulStahr/Multiview/tree/master/test/position)|
+|Flow|Radians or relative distance change per frame|3|Half-float|[test-flow](https://github.com/PaulStahr/Multiview/tree/master/test/flow)|
+
 ## Flow
-|Entity|Information|
-|--|--|
-|Measure|Radians or relative distance change per frame|
-|Dimensions|3|
-|Precision|Half float|
-|Reference Test:|[test-flow](https://github.com/PaulStahr/Multiview/tree/master/test/flow)|
-
 The magnitude of the flow is independent of the position on the projection and scales linearly with the motion per frame. The direction of the flow is independent of the speed of motion. The first two components encode the motion tangential to the the view, the last one orthogonal to it.
-
-## Depth
-|Entity|Information|
-|--|--|
-|Measure|Euclidean distance|
-|Dimensions|1|
-|Precision|float|
-|Reference Test:|[test-depth](https://github.com/PaulStahr/Multiview/tree/master/test/depth)|
-
-## Position
-|Entity|Information|
-|--|--|
-|Measure|3d-position|
-|Dimension|3|
-|Precision|float|
-|Reference Test:|[test-position](https://github.com/PaulStahr/Multiview/tree/master/test/position)|
