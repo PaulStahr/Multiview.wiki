@@ -6,10 +6,6 @@ Increasing the field of view close to 180° make it impossible to get a perspect
 |Spherical|:heavy_check_mark:|:heavy_check_mark:|[wiki](https://en.wikipedia.org/wiki/Azimuthal_equidistant_projection)|
 |Equirectangular|:heavy_check_mark:||[wiki](https://en.wikipedia.org/wiki/Equirectangular_projection)|
 |Perspective|||[wiki](https://en.wikipedia.org/wiki/3D_projection#Perspective_projection)|
-### Spherical
-Multipass, Singlepass, Approximated
-### Equirectangular
-Multipass
 
 ## General
 ### Fov
