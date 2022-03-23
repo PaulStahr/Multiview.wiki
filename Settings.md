@@ -1,5 +1,15 @@
-### Approximated
-Apply non-eucledean geometry already in the vertex stage, bypassing the computational intensive creation of cubemaps. This can be faster by a factor up to 5, but distort large faces.
+## Coordinate System
+Increasing the field of view close to 180° make it impossible to get a perspective projection. For this reason different non-eucledean geometries can be selected. The approximated versions calculate the transformation already in the vertex stage, bypassing the computational intensive creation of cubemaps, and thus beeing much faster but also add some distortion depending on the size of the projected triangles.
+
+|Mode|Cubemap|Approximated|Link|
+|--|--|--|--|
+|Spherical|:heavy_check_mark:|:heavy_check_mark:|[wiki](https://en.wikipedia.org/wiki/Azimuthal_equidistant_projection)|
+|Equirectangular|:heavy_check_mark:||[wiki](https://en.wikipedia.org/wiki/Equirectangular_projection)|
+|Perspective|||[wiki](https://en.wikipedia.org/wiki/3D_projection#Perspective_projection)|
+### Spherical
+Multipass, Singlepass, Approximated
+### Equirectangular
+Multipass
 
 ## General
 ### Fov
