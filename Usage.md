@@ -1,7 +1,7 @@
 ## Arguments
 The program can be started by
 
-./Multiview (<script>)
+./Multiview (-s "<script> <arg1> ... <argn>") (-p "<pythonscript> <arg1> ... <argn>") (-c "command1;...;commandn")
 
 This will open the gui and run the commands of the script line by line if specified. Control can be done either by command line or by the gui.
 
